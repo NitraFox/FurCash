@@ -47,6 +47,10 @@ Téléchargez `FurCash-Installation-x.y.z.exe` dans la [dernière version](https
 
 Une imprimante ticket Epson en USB (essayée avec une TM-T20II) et, si vous voulez, un tiroir-caisse branché dessus. Sans imprimante, la vente reste possible et les tickets attendent.
 
+## Mode d'emploi
+
+Le [wiki](https://github.com/NitraFox/FurCash/wiki) explique la vente, les billets, la clôture, l'usage professionnel et le matériel.
+
 ## À savoir
 
 Ce dépôt ne contient que les versions publiées, pas le code source. Les captures montrent des données inventées.
